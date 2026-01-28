@@ -153,7 +153,7 @@ export default function App() {
 
         <Center>
           <Image
-            src="/green_api_logo.svg"
+            src="green_api_logo.svg"
             h={100}
             w="auto"
             fit="contain"
